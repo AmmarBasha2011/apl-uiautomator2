@@ -3,7 +3,7 @@
  "package": "uiautomator2",
  "version": "1.0.0",
  "title": "مكتبة uiautomator2 للغة APL",
- "description": "مكتبة uiautomator2 للغة APL. كلمات عربية للغة APL تلف حزمة uiautomator2.",
+ "description": "التحكّم بهواتف أندرويد من بايثون بأسماء عربية: الأجهزة واللمس.",
  "entry": "uiautomator2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
